@@ -8,3 +8,5 @@ scipy
 pandas
 matplotlib
 jupyterlab
+onnxruntime
+python-picard
